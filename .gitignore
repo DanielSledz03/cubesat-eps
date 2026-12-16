@@ -1,0 +1,10 @@
+# KiCad local settings, locks and autosave files
+.DS_Store
+*.kicad_prl
+*.lck
+.kicad_*
+.history/
+*-backups/
+fp-info-cache
+_autosave-*
+*.kicad_pcb-bak

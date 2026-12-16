@@ -1,0 +1,7 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "moje") (type "KiCad") (uri "${KIPRJMOD}/moje.pretty") (options "") (descr ""))
+	(lib (name "moje_footprinty") (type "KiCad") (uri "${KIPRJMOD}/moje_footprinty.pretty") (options "") (descr ""))
+	(lib (name "moje_footrpinty") (type "KiCad") (uri "${KIPRJMOD}/moje_footrpinty.pretty") (options "") (descr ""))
+	(lib (name "my_footprints") (type "KiCad") (uri "${KIPRJMOD}/my_footprints.pretty") (options "") (descr ""))
+)
